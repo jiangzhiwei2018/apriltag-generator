@@ -114,7 +114,8 @@ export async function generateTags(config, setPdfUrl, setTagJson, setFreeze) {
   const tagPrefix = TAG_CONFIG[tagFamily].tag_prefix;
 
   // Ensure tag full size fits on page
-  const tagSize = (tagWindowSize / tagWindowPixels) * tagPixels;
+  const tagSize = tagWindowSize;
+  const actualWindowSize = (tagSize / tagPixels) * tagWindowPixels;
   const tagFullSize = tagSize + 2 * tagMargin + 2 * tagPadding;
 
   if (tagFullSize >= pageWidth || tagFullSize >= pageHeight) {
@@ -220,7 +221,7 @@ export async function generateTags(config, setPdfUrl, setTagJson, setFreeze) {
       tagCoordinates[pageIndex].push({
         id: tagId,
         family: tagFamily,
-        windowSize: tagWindowSize,
+        windowSize: actualWindowSize,
         center: [xShift, yShift],
         corners: [
           [xShift - s / 2, yShift + s / 2],

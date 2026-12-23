@@ -8,6 +8,7 @@ import {
   FormControlLabel,
   Checkbox,
   InputLabel,
+  Link,
   MenuItem,
   FormControl,
   Select,
@@ -173,6 +174,17 @@ const App = () => {
       <Typography variant="h2" align="center" gutterBottom sx={{ fontWeight: 'bold' }}>
         AprilTag Generator
       </Typography>
+      <Typography variant="body2" align="center" color="text.secondary">
+        Repaired fork with unified PDF tag sizing. Original project copyright © 2024 Shiqi Liu, {" "}
+        <Link
+          href="https://github.com/shiqiliu-67/apriltag-generator"
+          target="_blank"
+          rel="noreferrer"
+        >
+          AprilTag Generator
+        </Link>
+        {" "} (MIT License).
+      </Typography>
       <Grid container spacing={2} style={{ marginTop: 30 }}>
         <Grid size={6}>
           <FormControl fullWidth>
@@ -211,7 +223,7 @@ const App = () => {
         </Grid>
         <Grid size={6}>
           <TextField
-            label="Tag Window Size (cm)"
+            label="Tag Size (cm)"
             name="tagWindowSize"
             type="number"
             value={inputs.tagWindowSize}

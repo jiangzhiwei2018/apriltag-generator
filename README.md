@@ -2,6 +2,12 @@
 
 A simple, easy-to-use AprilTag generator that creates multiple tags in a single PDF file. Ideal for object detection, pose estimation, and camera calibration.
 
+## Repaired Fork Notice
+
+This is a repaired fork of [shiqiliu-67/apriltag-generator](https://github.com/shiqiliu-67/apriltag-generator), maintained at [jiangzhiwei2018/apriltag-generator](https://github.com/jiangzhiwei2018/apriltag-generator). It unifies PDF tag sizing so that the configured **Tag Size** equals the complete generated tag size for every supported tag family.
+
+Original application: **Copyright (c) 2024 Shiqi Liu**, released under the **MIT License**. This fork preserves attribution to the original author and contributors. The bundled AprilTag images are separately licensed under the BSD 2-Clause License; see [`public/apriltag_imgs/LICENSE`](public/apriltag_imgs/LICENSE).
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
